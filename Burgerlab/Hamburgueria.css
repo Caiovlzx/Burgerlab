@@ -1,0 +1,83 @@
+body {
+background-color: #2e2a26;
+font-family: script;
+margin: 0%;
+padding: 0%;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.Cabecalho {
+    background-image: url(https://images.pexels.com/photos/7807897/pexels-photo-7807897.png);
+    background: rgba(0, 0, 0,0, 0.5);
+    background-size: cover;
+    background-position: 50% 80%;
+    padding: 5%;
+    border: 5%;
+    text-align: center;
+    font: bold 30px script;
+    color: #FFFFFF;
+}
+.C1 {
+    padding: 1%;
+    border: 1%;;
+    font-size: 25px;
+    display: flex;
+    align-items: flex-start;
+}
+.info {
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+}
+
+.i1 {
+    padding-top: 37px;
+    padding-right: 10px;
+    width: 280px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #FFFFFF;
+}
+
+.Barra {
+    background-color:#2e2a26;
+    padding: 1%;
+    border: 1%;
+    text-align: right;;
+    right: 0;
+    display: block;
+    position: absolute;
+    height: 100%;
+    box-shadow: #000000 0px 0px 10px;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+li {
+    padding-bottom: 10px;
+}
+
+.Barra a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.Barra a:hover {
+    color: #a8906d;
+    background-color: #c55c06;
+    border-radius: 5px;
+}
+
